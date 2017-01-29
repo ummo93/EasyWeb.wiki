@@ -44,3 +44,17 @@ public class Main {
 ```
 
 After that, if all is right, you will may open a browser at 'localhost:5000' address, and watch an "ok" message.
+
+# A few additional features:
+```java
+/* Set a path for static files such as .ftl templates, .html, .json, etc... **/
+app.setStaticPath("./src/main/resources/");
+/* Set a path for public files such as scripts, which downloaded from static pages (.css, .js, etc...) **/
+app.setPublicPath("./src/main/resources/public/");
+```
+
+If you want to better distribute the structure of your application, you can write handlers in one place, and handle them in another, for example:
+```java
+app.get("/", Controller::mainPage);
+```
+Where ``` Controller::mainPage ``` is a the same thing as call ```Controller.mainPage(req, res)```. Thus you can process requests within the Controller class.
