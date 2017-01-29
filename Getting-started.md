@@ -1,5 +1,3 @@
-# Getting started
-
 To start using a framework, you must create a maven-project and paste address of the repository in pom.xml file and fill dependencies section like that:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
