@@ -15,11 +15,11 @@ To start using a framework, you must create a maven-project and paste address of
       </repository>
   </repositories>
   <dependencies>
-    <dependency>
-       <groupId>com.github.ummo93</groupId>
-       <artifactId>EasyWeb</artifactId>
-       <version>dfe6fc7e8e</version>
-   </dependency>
+      <dependency>
+	  <groupId>com.github.ummo93</groupId>
+	  <artifactId>EasyWeb</artifactId>
+          <version>1.0.0</version>
+      </dependency>
   </dependencies>
 </project>
 ```
