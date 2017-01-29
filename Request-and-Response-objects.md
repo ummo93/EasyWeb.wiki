@@ -23,7 +23,7 @@ Class Response, with which you can send a response to client
 response.type();         // set the content type of response data (take a 1 String-type parameter)
 response.send();         // sending a String to client (take a 2 parameter (String data, int status))
 response.sendFile();     // send a file to client, takes 1 String param. - path to file regarding the 
-                         //paths specified in app.setStaticPath() method
+                         // paths specified in app.setStaticPath() method
 response.render();       // render a freemarker template, takes a 2 params. 1 - path to .ftl template 
                          // regarding the paths specified in app.setStaticPath() method
 response.redirect();     // redirect client to URL, which set as parameter of this method
