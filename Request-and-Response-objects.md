@@ -13,8 +13,8 @@ request.cookies()         // working with cookies, more details in the next chap
 request.form()            // dictionary which contains a parsed body of x-www-form-urlencoded POST request
 request.body              // a body of POST request in String format
 request.query             // string with get parameters, if exists
-request.queryPararms()    // parse a GET parameters to Map (v1.0.1+)
-request.queryPararms("e") // return a String with value of GET parameter (v1.0.1+)
+request.queryPararms()    // parse a GET parameters to Map (v1.0.2+)
+request.queryPararms("e") // return a String with value of GET parameter (v1.0.2+)
 ```
 
 Class Response, with which you can send a response to client
