@@ -18,7 +18,7 @@ To start using a framework, you must create a maven-project and paste address of
       <dependency>
 	  <groupId>com.github.ummo93</groupId>
 	  <artifactId>EasyWeb</artifactId>
-          <version>1.0.2</version>
+          <version>1.0.3</version>
       </dependency>
   </dependencies>
 </project>
@@ -27,7 +27,7 @@ To start using a framework, you must create a maven-project and paste address of
 Go to the sources directory to Main.java file and start with:
 
 ```java
-import static com.appartika.easyweb.App.*;
+import static com.appartika.easyweb.Core.*;
 
 public class Main {
     public static void main(String[] args) {
@@ -55,4 +55,8 @@ get("/", Controller::mainPage);
 ```
 Where ``` Controller::mainPage ``` is a the same thing as call ```Controller.mainPage(req, res)```. Thus you can process requests within the Controller class.
 
-* If you want to parse JSON String to Map you can use ```App.fromJson()``` method. And use a ```toJson()``` to reverse operation.
+* If you want to parse JSON String to Map you can import:
+```java
+import static com.appartika.easyweb.Extensions.*;
+``` 
+and use: ```fromJson()``` method, or if you want to parse map data to Json, you can use a ```toJson()``` method.
