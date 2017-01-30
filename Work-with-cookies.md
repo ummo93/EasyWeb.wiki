@@ -6,6 +6,6 @@ You can get access to work with cookie using cookie methods of request object:
 request.cookies();                         // adds cookies to the map
 request.cookie("example");                 // get access to the cookie via name
 request.cookie("example", "value");        // set cookie with a value
-request.cookie("example", "value", 1000);  // set cookie with max-age term
+request.cookie("example", "value", 1000);  // set cookie with max-age term (in sec)
 request.removeCookie("example");           // remove cookie
 ```
