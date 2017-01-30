@@ -6,13 +6,15 @@ Class Request, with which you can to process requests
 request.headers();       // the headers dictionary
 request.method();        // string with req. method, "GET" for example 
 request.uri;             // string with req. path, "/rest/hello" for example
+request.exchange         // object which contains an all methods of com.sun.net.httpserver.HttpExchange standart package
 request.cookie(), 
 request.removeCookie(), 
-request.cookies()        // working with cookies, more details in the next chapter
-request.form()           // dictionary which contains a parsed body of x-www-form-urlencoded POST request
-request.body             // a body of POST request in String format
-request.query            // string with get parameters, if exists
-request.exchange         // object which contains an all methods of com.sun.net.httpserver.HttpExchange standart package
+request.cookies()         // working with cookies, more details in the next chapter
+request.form()            // dictionary which contains a parsed body of x-www-form-urlencoded POST request
+request.body              // a body of POST request in String format
+request.query             // string with get parameters, if exists
+request.queryPararms()    // parse a GET parameters to Map (v1.0.1+)
+request.queryPararms("e") // return a String with value of GET parameter (v1.0.1+)
 ```
 
 Class Response, with which you can send a response to client
