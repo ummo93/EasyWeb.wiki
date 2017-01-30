@@ -9,27 +9,27 @@ This methods builded using lambda expressions, and has some parameters such as:
 In body of lambda you may use 'req' and 'res' objects, which contains some methods for requests processing, and similar response methods.
 
 ```java
-app.get("/", (req, res) -> {
+get("/", (req, res) -> {
     // GET request
 });
 
-app.post("/", (req, res) -> {
+post("/", (req, res) -> {
     // POST request
 });
 
-app.put("/", (req, res) -> {
+put("/", (req, res) -> {
     // PUT request
 });
 
-app.patch("/", (req, res) -> {
+patch("/", (req, res) -> {
     // PATCH request
 });
 
-app.delete("/", (req, res) -> {
+delete("/", (req, res) -> {
     // DELETE request
 });
 
-app.all("/", (req, res) -> {
+all("/", (req, res) -> {
     // Handle of the all types of requests
 });
 ```
