@@ -53,10 +53,10 @@ app.setStaticPath("./src/main/resources/");
 app.setPublicPath("./src/main/resources/public/");
 ```
 
-If you want to better distribute the structure of your application, you can write handlers in one place, and handle them in another, for example:
+* If you want to better distribute the structure of your application, you can write handlers in one place, and handle them in another, for example:
 ```java
 app.get("/", Controller::mainPage);
 ```
 Where ``` Controller::mainPage ``` is a the same thing as call ```Controller.mainPage(req, res)```. Thus you can process requests within the Controller class.
 
-If you want to parse JSON String to Map you can use ```App.fromJson()``` method. And use a ```toJson()``` to reverse operation.
+* If you want to parse JSON String to Map you can use ```App.fromJson()``` method. And use a ```toJson()``` to reverse operation.
